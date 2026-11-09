@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-10-17T06:10:06+00:00",
+  "updatedAt": "2026-11-09T13:40:02+00:00",
   "prices": {
     "Dacia|Logan": [
       {
@@ -448,11 +448,11 @@
     "Peugeot|2008": [
       {
         "trim": "ALLURE 1.2 Hybrid 145hp eDCS6",
-        "price": 2353000
+        "price": 62353000
       },
       {
         "trim": "GT 1.2 Hybrid 145hp eDCS6",
-        "price": 2632000
+        "price": 62632000
       }
     ],
     "Toyota|Yaris Cross": [
@@ -932,7 +932,13 @@
         "price": 2775000,
         "list": 3297000
       }
+    ],
+    "Peugeot|408": [
+      {
+        "trim": "Resmî başlangıç fiyatı",
+        "price": 62685000
+      }
     ]
   },
-  "checkedAt": "2026-11-02T13:12:33+00:00"
+  "checkedAt": "2026-11-09T13:40:02+00:00"
 }
